@@ -1,0 +1,11 @@
+SSH acces LIST
+
+1.go to
+   cd /etc/ssh/
+   configure nano{vi,vim} sshd_config
+2.edit file add these rows
+   PermitRootLogin yes
+   AllowUsers root
+3.restart SERVICE
+   service sshd restart
+
